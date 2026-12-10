@@ -1,6 +1,6 @@
 {
   "min_stars": 50000,
-  "last_run_at": "2026-12-08T07:12:22+09:00",
+  "last_run_at": "2026-12-11T07:12:23+09:00",
   "analyzed": [
     "521xueweihan/HelloGitHub",
     "996icu/996.ICU",
@@ -86,7 +86,8 @@
     "HKUDS/CLI-Anything",
     "jingyaogong/minimind",
     "cursor/plugins",
-    "RinDig/icm-architect"
+    "RinDig/icm-architect",
+    "langbot-app/LangBot"
   ],
   "exhausted": false,
   "last_candidate_refresh": "2026-10-15T09:29:19+09:00",
