@@ -1,6 +1,6 @@
 {
   "min_stars": 50000,
-  "last_run_at": "2026-12-18T07:12:39+09:00",
+  "last_run_at": "2026-12-22T07:12:10+09:00",
   "analyzed": [
     "521xueweihan/HelloGitHub",
     "996icu/996.ICU",
@@ -89,7 +89,8 @@
     "RinDig/icm-architect",
     "langbot-app/LangBot",
     "heygen-com/hyperframes",
-    "openai/plugins"
+    "openai/plugins",
+    "Leonxlnx/cinetic"
   ],
   "exhausted": false,
   "last_candidate_refresh": "2026-10-15T09:29:19+09:00",
