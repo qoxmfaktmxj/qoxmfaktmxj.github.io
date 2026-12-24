@@ -1,6 +1,6 @@
 {
   "min_stars": 50000,
-  "last_run_at": "2026-12-22T07:12:10+09:00",
+  "last_run_at": "2026-12-25T07:12:30+09:00",
   "analyzed": [
     "521xueweihan/HelloGitHub",
     "996icu/996.ICU",
@@ -90,7 +90,8 @@
     "langbot-app/LangBot",
     "heygen-com/hyperframes",
     "openai/plugins",
-    "Leonxlnx/cinetic"
+    "Leonxlnx/cinetic",
+    "nextlevelbuilder/ui-ux-pro-max-skill"
   ],
   "exhausted": false,
   "last_candidate_refresh": "2026-10-15T09:29:19+09:00",
