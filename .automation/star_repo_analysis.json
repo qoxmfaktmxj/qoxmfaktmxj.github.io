@@ -1,6 +1,6 @@
 {
   "min_stars": 50000,
-  "last_run_at": "2026-12-29T07:12:07+09:00",
+  "last_run_at": "2027-01-01T07:10:22+09:00",
   "analyzed": [
     "521xueweihan/HelloGitHub",
     "996icu/996.ICU",
@@ -92,10 +92,11 @@
     "openai/plugins",
     "Leonxlnx/cinetic",
     "nextlevelbuilder/ui-ux-pro-max-skill",
-    "0x0funky/agent-sprite-forge"
+    "0x0funky/agent-sprite-forge",
+    "KeygraphHQ/shannon"
   ],
   "exhausted": false,
   "last_candidate_refresh": "2026-10-15T09:29:19+09:00",
   "selection_mode": "github_trending_daily",
-  "last_trending_rank": 1
+  "last_trending_rank": 3
 }
